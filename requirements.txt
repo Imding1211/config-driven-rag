@@ -1,0 +1,12 @@
+langchain-text-splitters
+langchain_google_genai
+langchain-community
+langchain-ollama
+langchain-chroma
+duckduckgo-search
+python-dotenv
+langgraph
+requests
+ddgs
+fastapi
+uvicorn
